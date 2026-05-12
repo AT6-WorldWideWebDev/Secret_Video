@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Find the Secret Video</title>
+  <style>
+    body {
+      background: #050509;
+      color: #f5f5f5;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      margin-top: 40px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 1.4rem;
+    }
+
+    p {
+      color: #b0b0b0;
+      font-size: 0.95rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      max-width: 640px;
+      margin: 40px auto 60px;
+      padding: 0 16px;
+    }
+
+    .grid img {
+      width: 100%;
+      border-radius: 12px;
+      cursor: pointer;
+      border: 1px solid #222;
+      box-shadow: 0 0 0 rgba(0,0,0,0);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .grid img:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+      border-color: #6b46ff;
+    }
+
+    .fake {
+      pointer-events: none; /* not clickable */
+    }
+
+    footer {
+      margin-bottom: 30px;
+      font-size: 0.8rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>Find the Secret Video</h1>
+  <p>All thumbnails are identical. Only one opens the hidden YouTube link.</p>
+
+  <div class="grid">
+    <!-- Replace image.jpg with your actual image URL or file name in the repo -->
+
+    <img src="image.jpg" alt="Mystery Image" class="fake">
+    <img src="image.jpg" alt="Mystery Image" class="fake">
+
+    <!-- REAL image (clickable) -->
+    <a href="https://www.youtube.com/shorts/cCTwEPgE8VU?si=TqFS5F78oJSwEPVB" target="_blank" rel="noopener noreferrer">
+      <img src="image.jpg" alt="Secret Video">
+    </a>
+
+    <img src="image.jpg" alt="Mystery Image" class="fake">
+    <img src="image.jpg" alt="Mystery Image" class="fake">
+    <img src="image.jpg" alt="Mystery Image" class="fake">
+    <img src="image.jpg" alt="Mystery Image" class="fake">
+    <img src="image.jpg" alt="Mystery Image" class="fake">
+    <img src="image.jpg" alt="Mystery Image" class="fake">
+  </div>
+
+  <footer>
+    A little secret for the ones who look closer.
+  </footer>
+</body>
+</html>
